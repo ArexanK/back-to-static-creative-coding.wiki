@@ -16,3 +16,5 @@
 ![55688F1E-D87B-4E38-B0C0-069E34B16DD0](https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/a9549be6-67dd-415b-8306-2bfd15ab9e1c)
 
 ## Sketches:
+
+![1258A310-C5A2-47FC-B361-52148316ED82](https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/a70e88a6-484b-4301-a84e-9c89d8e8074f)
