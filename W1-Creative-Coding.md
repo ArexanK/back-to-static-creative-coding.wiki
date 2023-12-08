@@ -34,3 +34,82 @@
 
 
 # 3. Bouwen
+```js
+ <div class="area">
+        <ul class="bubbels">
+
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><BtnPrimary href="/becomeSponsor" title="Become sponsor"></BtnPrimary></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><NavLink href="/promise" title="Promise"></NavLink></li>
+            <li><NavLink href="/about" title="About"></NavLink></li>
+            <li><NavLink href="/promise" title="Promise"></NavLink></li>
+        </ul>
+    </div>
+
+```
+
+```js
+.bubbels {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    list-style: none;
+    padding: 0;
+}
+
+.bubbels li {
+    position: absolute;
+    display: inline-block;
+    list-style: none;
+    width: 100px;
+    height: 100px;
+    animation: animate 8s linear infinite;
+    background-color: #ff65b7;
+    bottom: -150px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(255, 0, 150, 0.5);
+    transform-origin: bottom center;
+}
+
+```
+
+```js
+@keyframes animate {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 1;
+        border-radius: 50%;
+    }
+
+    50% {
+        transform: translateY(-500px) rotate(320deg);
+        opacity: 1;
+        border-radius: 50%;
+    }
+
+    100% {
+        transform: translateY(-1000px) rotate(720deg);
+        opacity: 1;
+        border-radius: 50%;
+    }
+
+
+
+```
+
+# 4. Integreren
+<img width="1249" alt="Screenshot 2023-12-08 at 11 28 02" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/cbcd18c0-8cb3-49e1-ac08-0aac3efcbed4">
