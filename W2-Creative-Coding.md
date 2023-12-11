@@ -13,7 +13,8 @@ Definition Done:
 ***
 
 Analyseren: 
-<img width="1283" alt="Screenshot 2023-12-11 at 14 36 53" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/0d3f7704-e0d0-438f-a4b5-780aca09501b">
+
+<img width="1279" alt="Screenshot 2023-12-11 at 15 51 28" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/9a636de3-168f-49ca-9ff5-a012eddff140">
 
 
 Moodboard: 
