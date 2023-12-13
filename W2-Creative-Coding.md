@@ -24,6 +24,7 @@ Moodboard:
 
 Sketch: 
 
-<img width="913" alt="Screenshot 2023-12-13 at 09 34 59" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/98525b37-3fe8-45a5-8d44-5a29e066fc37">
+
+<img width="913" alt="Screenshot 2023-12-13 at 09 34 59" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/0474ad21-f041-4a27-b2a9-666dd254e310">
 
 
