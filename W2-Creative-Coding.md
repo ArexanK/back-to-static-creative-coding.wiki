@@ -12,7 +12,7 @@ Definition Done:
 
 ***
 
-Analyseren: 
+# Analyseren: 
 
 <img width="1279" alt="Screenshot 2023-12-11 at 15 51 28" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/9a636de3-168f-49ca-9ff5-a012eddff140">
 
