@@ -19,6 +19,7 @@ Analyseren:
 
 Moodboard: 
 
+<img width="674" alt="Screenshot 2023-12-13 at 10 18 37" src="https://github.com/ArexanK/back-to-static-creative-coding/assets/94745953/5a6550bf-5fb6-4b1b-a0a2-24f3f1b4dee3">
 
 
 Sketch: 
